@@ -1,0 +1,554 @@
+[
+{
+"title": "Programmer Analyst 4",
+"wage": 37.64,
+"nte": 86.77,
+"employer": "CBN Tech Force, Inc.",
+"gap": 49.13,
+"share": 0.434
+},
+{
+"title": "Enterprise Architect",
+"wage": 95.2,
+"nte": 106.65,
+"employer": "Kyyba, Inc.",
+"gap": 11.45,
+"share": 0.893
+},
+{
+"title": "Infrastructure Solutions Architect 3",
+"wage": 52.88,
+"nte": 88.86,
+"employer": "Tekdelite, LLC",
+"gap": 35.98,
+"share": 0.595
+},
+{
+"title": "Network Engineer 4",
+"wage": 55.0,
+"nte": 82.32,
+"employer": "Novalink Solutions, LLC",
+"gap": 27.32,
+"share": 0.668
+},
+{
+"title": "Programmer 6",
+"wage": 37.48,
+"nte": 94.27,
+"employer": "IT RESOURCES, INC.",
+"gap": 56.79,
+"share": 0.398
+},
+{
+"title": "Cloud Engineer",
+"wage": 38.46,
+"nte": 90.9,
+"employer": "SYSINTEL, INC.",
+"gap": 52.44,
+"share": 0.423
+},
+{
+"title": "Programmer Analyst 5",
+"wage": 37.48,
+"nte": 90.68,
+"employer": "Tek Tree LLC",
+"gap": 53.2,
+"share": 0.413
+},
+{
+"title": "Programmer Analyst 6",
+"wage": 37.48,
+"nte": 103.15,
+"employer": "SCG Solutions LLC",
+"gap": 65.67,
+"share": 0.363
+},
+{
+"title": "Business Analyst 5",
+"wage": 49.6,
+"nte": 86.57,
+"employer": "TEKWISSEN LLC.",
+"gap": 36.97,
+"share": 0.573
+},
+{
+"title": "Programmer Analyst 4",
+"wage": 50.48,
+"nte": 86.77,
+"employer": "WAYNSYS INC.",
+"gap": 36.29,
+"share": 0.582
+},
+{
+"title": "Programmer Analyst 5",
+"wage": 37.5,
+"nte": 90.68,
+"employer": "SCG Solutions LLC",
+"gap": 53.18,
+"share": 0.414
+},
+{
+"title": "System Analyst 5",
+"wage": 49.37,
+"nte": 82.13,
+"employer": "Tek Excel Inc",
+"gap": 32.76,
+"share": 0.601
+},
+{
+"title": "Programmer 3",
+"wage": 63.0,
+"nte": 68.4,
+"employer": "Novalink Solutions, LLC",
+"gap": 5.4,
+"share": 0.921
+},
+{
+"title": "Business Analyst 5",
+"wage": 40.41,
+"nte": 86.57,
+"employer": "TECH SMART SOLUTIONS LLC",
+"gap": 46.16,
+"share": 0.467
+},
+{
+"title": "It Security Architect 2",
+"wage": 44.35,
+"nte": 82.86,
+"employer": "Iyan, Inc.",
+"gap": 38.51,
+"share": 0.535
+},
+{
+"title": "Programmer Analyst 3",
+"wage": 43.7,
+"nte": 77.55,
+"employer": "LORSHI SYSTEMS LLC",
+"gap": 33.85,
+"share": 0.564
+},
+{
+"title": "Data Warehouse Architect 3",
+"wage": 65.25,
+"nte": 110.0,
+"employer": "Tekshapers, Inc.",
+"gap": 44.75,
+"share": 0.593
+},
+{
+"title": "Programmer 6",
+"wage": 60.0,
+"nte": 94.27,
+"employer": "Tekdelite, LLC",
+"gap": 34.27,
+"share": 0.636
+},
+{
+"title": "Database Administrator 5",
+"wage": 39.62,
+"nte": 93.59,
+"employer": "3i INFOTECH, INC.",
+"gap": 53.97,
+"share": 0.423
+},
+{
+"title": "Database Administrator 5",
+"wage": 64.0,
+"nte": 93.59,
+"employer": "Tekdelite, LLC",
+"gap": 29.59,
+"share": 0.684
+},
+{
+"title": "Programmer Analyst 5",
+"wage": 40.46,
+"nte": 90.68,
+"employer": "Tek Tree LLC",
+"gap": 50.22,
+"share": 0.446
+},
+{
+"title": "Cloud Engineer",
+"wage": 46.93,
+"nte": 90.9,
+"employer": "Tekdelite, LLC",
+"gap": 43.97,
+"share": 0.516
+},
+{
+"title": "Cloud Engineer",
+"wage": 46.93,
+"nte": 90.9,
+"employer": "Tekdelite, LLC",
+"gap": 43.97,
+"share": 0.516
+},
+{
+"title": "Programmer Analyst 6",
+"wage": 43.27,
+"nte": 103.15,
+"employer": "VERNUS TECHNOLOGIES, INC.",
+"gap": 59.88,
+"share": 0.419
+},
+{
+"title": "Programmer Analyst 6",
+"wage": 74.0,
+"nte": 103.15,
+"employer": "Tekdelite, LLC",
+"gap": 29.15,
+"share": 0.717
+},
+{
+"title": "Business Analyst 5",
+"wage": 54.0,
+"nte": 86.57,
+"employer": "Tekdelite, LLC",
+"gap": 32.57,
+"share": 0.624
+},
+{
+"title": "Business Analyst 5",
+"wage": 50.4,
+"nte": 86.57,
+"employer": "Tekdelite, LLC",
+"gap": 36.17,
+"share": 0.582
+},
+{
+"title": "Systems Analyst 5",
+"wage": 49.37,
+"nte": 82.13,
+"employer": "Tek Excel Inc.",
+"gap": 32.76,
+"share": 0.601
+},
+{
+"title": "System Administrator 2",
+"wage": 45.35,
+"nte": 63.24,
+"employer": "RICEFW Technologies Inc.",
+"gap": 17.89,
+"share": 0.717
+},
+{
+"title": "Programmer 6",
+"wage": 62.38,
+"nte": 94.27,
+"employer": "Tekdelite, LLC",
+"gap": 31.89,
+"share": 0.662
+},
+{
+"title": "Cloud Architect",
+"wage": 46.93,
+"nte": 112.44,
+"employer": "Zume IT, Inc.",
+"gap": 65.51,
+"share": 0.417
+},
+{
+"title": "Business Analyst 5",
+"wage": 40.0,
+"nte": 86.57,
+"employer": "SOPHLOGIC GLOBAL LLC.",
+"gap": 46.57,
+"share": 0.462
+},
+{
+"title": "Programmer 6",
+"wage": 63.63,
+"nte": 94.27,
+"employer": "RICEFW Technologies Inc.",
+"gap": 30.64,
+"share": 0.675
+},
+{
+"title": "Programmer Analyst 4",
+"wage": 46.68,
+"nte": 86.77,
+"employer": "AMERICAN IT SOLUTIONS INC.",
+"gap": 40.09,
+"share": 0.538
+},
+{
+"title": "Data Warehouse Architect 3",
+"wage": 57.69,
+"nte": 110.0,
+"employer": "Tekshapers, Inc.",
+"gap": 52.31,
+"share": 0.524
+},
+{
+"title": "Software Test Analyst 5",
+"wage": 44.79,
+"nte": 80.57,
+"employer": "RICEFW Technologies Inc.",
+"gap": 35.78,
+"share": 0.556
+},
+{
+"title": "Programmer Analyst 6",
+"wage": 83.11,
+"nte": 103.15,
+"employer": "Tekdelite, LLC",
+"gap": 20.04,
+"share": 0.806
+},
+{
+"title": "Programmer 6",
+"wage": 60.1,
+"nte": 94.27,
+"employer": "Tekdelite, LLC",
+"gap": 34.17,
+"share": 0.637
+},
+{
+"title": "Programmer Analyst 6",
+"wage": 67.0,
+"nte": 103.15,
+"employer": "Tekdelite, LLC",
+"gap": 36.15,
+"share": 0.65
+},
+{
+"title": "Infrastructure Solutions Architect 3",
+"wage": 66.5,
+"nte": 88.86,
+"employer": "Tekshapers, Inc.",
+"gap": 22.36,
+"share": 0.748
+},
+{
+"title": "It Security Analyst 3",
+"wage": 55.0,
+"nte": 81.46,
+"employer": "RICEFW Technologies Inc.",
+"gap": 26.46,
+"share": 0.675
+},
+{
+"title": "Programmer Analyst 6",
+"wage": 83.11,
+"nte": 103.15,
+"employer": "Tekdelite, LLC",
+"gap": 20.04,
+"share": 0.806
+},
+{
+"title": "Programmer 6",
+"wage": 41.51,
+"nte": 94.27,
+"employer": "Tekdelite, LLC",
+"gap": 52.76,
+"share": 0.44
+},
+{
+"title": "Programmer Analyst 6",
+"wage": 52.88,
+"nte": 103.15,
+"employer": "VERNUS TECHNOLOGIES, INC.",
+"gap": 50.27,
+"share": 0.513
+},
+{
+"title": "Cloud Architect",
+"wage": 47.69,
+"nte": 112.44,
+"employer": "AMERICAN IT SOLUTIONS INC.",
+"gap": 64.75,
+"share": 0.424
+},
+{
+"title": "Project Manager 1",
+"wage": 40.48,
+"nte": 81.05,
+"employer": "ARDOR IT SYSTEMS LLC",
+"gap": 40.57,
+"share": 0.499
+},
+{
+"title": "Database Administrator 4",
+"wage": 55.0,
+"nte": 84.95,
+"employer": "Tekdelite, LLC",
+"gap": 29.95,
+"share": 0.647
+},
+{
+"title": "Cloud Architect",
+"wage": 93.75,
+"nte": 112.44,
+"employer": "CNET GLOBAL SOLUTIONS, INC",
+"gap": 18.69,
+"share": 0.834
+},
+{
+"title": "Programmer Analyst 6",
+"wage": 40.87,
+"nte": 103.15,
+"employer": "Real Time Technology Services, LLC",
+"gap": 62.28,
+"share": 0.396
+},
+{
+"title": "Software Test Analyst 5",
+"wage": 44.71,
+"nte": 80.57,
+"employer": "Isolve Technology Inc",
+"gap": 35.86,
+"share": 0.555
+},
+{
+"title": "Software Solutions Architect",
+"wage": 62.0,
+"nte": 94.9,
+"employer": "Vajraasys Limited",
+"gap": 32.9,
+"share": 0.653
+},
+{
+"title": "Software Solutions Architect",
+"wage": 62.0,
+"nte": 94.9,
+"employer": "Vajraasys Limited",
+"gap": 32.9,
+"share": 0.653
+},
+{
+"title": "Software Solutions Architect",
+"wage": 66.35,
+"nte": 94.9,
+"employer": "Global IT Family LLC",
+"gap": 28.55,
+"share": 0.699
+},
+{
+"title": "Software Solutions Architect",
+"wage": 66.35,
+"nte": 94.9,
+"employer": "Global IT Family LLC",
+"gap": 28.55,
+"share": 0.699
+},
+{
+"title": "Programmer Analyst 6",
+"wage": 62.0,
+"nte": 103.15,
+"employer": "RICEFW Technologies Inc.",
+"gap": 41.15,
+"share": 0.601
+},
+{
+"title": "Programmer Analyst 5",
+"wage": 60.0,
+"nte": 90.68,
+"employer": "RICEFW Technologies Inc.",
+"gap": 30.68,
+"share": 0.662
+},
+{
+"title": "Programmer Analyst 6",
+"wage": 70.0,
+"nte": 103.15,
+"employer": "Tekdelite, LLC",
+"gap": 33.15,
+"share": 0.679
+},
+{
+"title": "Data Warehouse Architect 3",
+"wage": 51.92,
+"nte": 110.0,
+"employer": "PROCAL TECHNOLOGIES INC",
+"gap": 58.08,
+"share": 0.472
+},
+{
+"title": "It Security Analyst 3",
+"wage": 47.93,
+"nte": 81.46,
+"employer": "Predica Inc.",
+"gap": 33.53,
+"share": 0.588
+},
+{
+"title": "It Security Analyst 3",
+"wage": 55.4,
+"nte": 81.46,
+"employer": "Predica Inc.",
+"gap": 26.06,
+"share": 0.68
+},
+{
+"title": "Software Test Analyst 5",
+"wage": 40.67,
+"nte": 80.57,
+"employer": "AMERICAN IT SOLUTIONS INC.",
+"gap": 39.9,
+"share": 0.505
+},
+{
+"title": "Database Administrator 3",
+"wage": 49.0,
+"nte": 80.37,
+"employer": "RICEFW Technologies Inc.",
+"gap": 31.37,
+"share": 0.61
+},
+{
+"title": "Cloud Engineer",
+"wage": 64.08,
+"nte": 90.9,
+"employer": "Tekdelite, LLC",
+"gap": 26.82,
+"share": 0.705
+},
+{
+"title": "Programmer Analyst 6",
+"wage": 68.0,
+"nte": 103.15,
+"employer": "SCG Solutions LLC",
+"gap": 35.15,
+"share": 0.659
+},
+{
+"title": "It Security Analyst 3",
+"wage": 47.9,
+"nte": 81.46,
+"employer": "AlgebraIT LLC",
+"gap": 33.56,
+"share": 0.588
+},
+{
+"title": "Programmer Analyst 4",
+"wage": 58.0,
+"nte": 86.77,
+"employer": "Tekdelite, LLC",
+"gap": 28.77,
+"share": 0.668
+},
+{
+"title": "Programmer Analyst 4",
+"wage": 67.0,
+"nte": 86.77,
+"employer": "SCG Solutions LLC",
+"gap": 19.77,
+"share": 0.772
+},
+{
+"title": "Programmer Analyst 4",
+"wage": 54.0,
+"nte": 86.77,
+"employer": "Tekdelite, LLC",
+"gap": 32.77,
+"share": 0.622
+},
+{
+"title": "Software Test Analyst 3",
+"wage": 39.0,
+"nte": 58.92,
+"employer": "RICEFW Technologies Inc.",
+"gap": 19.92,
+"share": 0.662
+}
+]
