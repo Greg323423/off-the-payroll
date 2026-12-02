@@ -2,7 +2,7 @@
 
 A one-page site on H-1B contract workers placed at State of Michigan agencies through staffing companies and the Knowledge Services IT staffing program (MIMSP). Built from U.S. Department of Labor disclosure data and State of Michigan contract documents.
 
-It's a plain static site: no build step, no external libraries, no tracking.
+It's a plain static site: no build step and no external libraries. Visits are counted with GoatCounter (https://offthepayroll.goatcounter.com), which uses no cookies and collects no personal information.
 
 ```
 index.html            the page
